@@ -39,3 +39,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# md files
+AI_AGENT_STORE_MVP.md
+AI_AGENT_STORE_PHASE2.md
+AI_AGENT_STORE_PHASE3.md
+AI_AGENT_STORE_PHASE4.md
+AI_AGENT_STORE_PHASE5_UI.md
+
