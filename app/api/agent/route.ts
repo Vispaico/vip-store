@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import { processAgentMessage } from "@/app/lib/agent";
+import { processAgentMessage } from "@/lib/agent";
 
 type RequestBody = {
   message: string;

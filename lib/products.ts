@@ -15,7 +15,7 @@ export const products: Product[] = [
     price: 89.0,
     image:
       "https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=80",
-    url: "https://example.com/products/midnight-stencil-crew",
+    url: "/products/midnight-stencil-crew",
     tags: ["crewneck", "heavy fabric", "street"],
     vibe: ["dark", "graffiti", "edgy"],
   },
@@ -25,7 +25,7 @@ export const products: Product[] = [
     price: 54.0,
     image:
       "https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=900&q=80",
-    url: "https://example.com/products/rainbow-tag-tee",
+    url: "/products/rainbow-tag-tee",
     tags: ["t-shirt", "prints", "bold"],
     vibe: ["colorful", "loud", "graffiti"],
   },
@@ -35,7 +35,7 @@ export const products: Product[] = [
     price: 92.5,
     image:
       "https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=900&q=80",
-    url: "https://example.com/products/paste-up-longline",
+    url: "/products/paste-up-longline",
     tags: ["longline", "minimal", "layering"],
     vibe: ["minimal", "neutral"],
   },
@@ -45,7 +45,7 @@ export const products: Product[] = [
     price: 168.0,
     image:
       "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80",
-    url: "https://example.com/products/noir-letterman",
+    url: "/products/noir-letterman",
     tags: ["jacket", "embroidery", "patchwork"],
     vibe: ["dark", "retro", "edgy"],
   },
@@ -55,7 +55,7 @@ export const products: Product[] = [
     price: 110.0,
     image:
       "https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=900&q=80",
-    url: "https://example.com/products/clean-block-hoodie",
+    url: "/products/clean-block-hoodie",
     tags: ["hoodie", "block color", "soft"],
     vibe: ["minimal"],
   },
@@ -65,7 +65,7 @@ export const products: Product[] = [
     price: 209.0,
     image:
       "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=80",
-    url: "https://example.com/products/signal-bomber",
+    url: "/products/signal-bomber",
     tags: ["bomber", "reflective", "utility"],
     vibe: ["bold", "colorful"],
   },
@@ -75,7 +75,7 @@ export const products: Product[] = [
     price: 62.0,
     image:
       "https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=80",
-    url: "https://example.com/products/storm-drip-tee",
+    url: "/products/storm-drip-tee",
     tags: ["drip", "oversized", "graffiti"],
     vibe: ["bold", "graffiti"],
   },
@@ -85,7 +85,7 @@ export const products: Product[] = [
     price: 150.0,
     image:
       "https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=900&q=80",
-    url: "https://example.com/products/neutral-letterman",
+    url: "/products/neutral-letterman",
     tags: ["letterman", "hardware", "stitched"],
     vibe: ["minimal", "retro"],
   },
@@ -95,7 +95,7 @@ export const products: Product[] = [
     price: 48.0,
     image:
       "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=900&q=80",
-    url: "https://example.com/products/chartreuse-doodle-hat",
+    url: "/products/chartreuse-doodle-hat",
     tags: ["cap", "stitching", "vibrant"],
     vibe: ["colorful", "bold"],
   },
@@ -105,7 +105,7 @@ export const products: Product[] = [
     price: 58.0,
     image:
       "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80",
-    url: "https://example.com/products/shattered-canvas-snap",
+    url: "/products/shattered-canvas-snap",
     tags: ["cap", "graffiti", "contrast"],
     vibe: ["edgy", "loud"],
   },
@@ -115,7 +115,7 @@ export const products: Product[] = [
     price: 54.0,
     image:
       "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=80",
-    url: "https://example.com/products/tonal-static-tee",
+    url: "/products/tonal-static-tee",
     tags: ["tee", "tonal", "soft"],
     vibe: ["minimal"],
   },
@@ -125,7 +125,7 @@ export const products: Product[] = [
     price: 134.0,
     image:
       "https://images.unsplash.com/photo-1499696015813-7d30e2cc5b0e?auto=format&fit=crop&w=900&q=80",
-    url: "https://example.com/products/night-drive-utility",
+    url: "/products/night-drive-utility",
     tags: ["vest", "pockets", "reflective"],
     vibe: ["bold", "gritty"],
   },
@@ -135,7 +135,7 @@ export const products: Product[] = [
     price: 68.0,
     image:
       "https://images.unsplash.com/photo-1503341455253-b2e723bb3dbb?auto=format&fit=crop&w=900&q=80",
-    url: "https://example.com/products/sun-bleached-stencil",
+    url: "/products/sun-bleached-stencil",
     tags: ["tee", "sun fading", "wear"],
     vibe: ["colorful", "graffiti"],
   },

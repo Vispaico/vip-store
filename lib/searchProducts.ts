@@ -66,6 +66,6 @@ export const searchProducts = (query: string, filters?: SearchFilters) => {
     }))
     .filter(({ score }) => score > 0)
     .sort((a, b) => b.score - a.score)
-    .slice(0, 5)
+    .slice(0, 4)
     .map(({ product }) => product);
 };
